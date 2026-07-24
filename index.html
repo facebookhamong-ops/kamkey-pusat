@@ -1,0 +1,1203 @@
+<!DOCTYPE html>
+<html lang="id" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KAMPUS – KAMKEY PUSAT | Komunitas Pemuda</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Google Fonts - Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ==================== LOADING SCREEN ==================== -->
+    <div id="loading-screen">
+        <div class="loader-content">
+            <div class="loader-logo mb-3">
+                <i class="fas fa-hands-helping text-warning" style="font-size: 4rem;"></i>
+            </div>
+            <div class="spinner-border text-warning" role="status" style="width: 3rem; height: 3rem;">
+                <span class="visually-hidden">Loading...</span>
+            </div>
+            <p class="text-white mt-3 fw-semibold">Memuat Presentasi...</p>
+            <div class="progress loader-progress mt-2" style="height: 4px; width: 200px;">
+                <div class="progress-bar progress-bar-striped progress-bar-animated bg-warning" style="width: 100%"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== NAVBAR ==================== -->
+    <nav id="mainNavbar" class="navbar navbar-expand-lg fixed-top py-3">
+        <div class="container">
+            <a class="navbar-brand fw-bold d-flex align-items-center" href="#home">
+                <i class="fas fa-hands-helping me-2 text-warning"></i>
+                <span class="brand-text">KAMPUS</span>
+                <span class="brand-sub ms-1">KAMKEY PUSAT</span>
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <i class="fas fa-bars text-white fs-3"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">Tentang</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#visi">Visi & Misi</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#nilai">Nilai</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#kegiatan">Ide Kegiatan</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#timeline">Timeline</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#struktur">Struktur</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#gallery">Galeri</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Lainnya</a>
+                        <ul class="dropdown-menu dropdown-menu-end glass-dropdown">
+                            <li><a class="dropdown-item" href="#anggaran">Rencana Anggaran</a></li>
+                            <li><a class="dropdown-item" href="#sponsor">Sponsor</a></li>
+                            <li><a class="dropdown-item" href="#form-ide">Form Ide</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item ms-lg-2">
+                        <button id="darkModeToggle" class="btn btn-sm glass-btn rounded-circle" title="Toggle Dark Mode">
+                            <i class="fas fa-moon"></i>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="home" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="container hero-content">
+            <div class="row min-vh-100 align-items-center">
+                <div class="col-lg-8 mx-auto text-center" data-aos="fade-up" data-aos-duration="1500">
+                    <div class="hero-badge mb-4" data-aos="zoom-in" data-aos-delay="300">
+                        <i class="fas fa-hands-helping me-2"></i> Komunitas Pemuda
+                    </div>
+                    <h1 class="hero-title display-1 fw-bold mb-3">
+                        <span class="text-gradient">KAMPUS</span>
+                        <span class="hero-divider">—</span>
+                        <span class="text-warning">KAMKEY</span>
+                        <span class="d-block text-white" style="font-size: 0.6em;">PUSAT</span>
+                    </h1>
+                    <p class="hero-subtitle lead text-white-50 mb-4" data-aos="fade-up" data-aos-delay="500">
+                        Komunitas Pemuda untuk Persatuan, Kreativitas, dan Pengabdian kepada Masyarakat
+                    </p>
+                    <div class="hero-tagline mb-5" data-aos="fade-up" data-aos-delay="600">
+                        <span class="tagline-text">"Bersatu dalam Kebersamaan, Berkarya untuk Masyarakat."</span>
+                    </div>
+                    <div class="hero-buttons d-flex flex-wrap justify-content-center gap-3" data-aos="fade-up" data-aos-delay="700">
+                        <a href="#about" class="btn btn-warning btn-lg hero-btn px-4 py-3 fw-semibold">
+                            <i class="fas fa-play-circle me-2"></i>Mulai Presentasi
+                        </a>
+                        <a href="#kegiatan" class="btn btn-outline-light btn-lg hero-btn-outline px-4 py-3 fw-semibold">
+                            <i class="fas fa-lightbulb me-2"></i>Lihat Ide Kegiatan
+                        </a>
+                        <a href="#timeline" class="btn btn-outline-warning btn-lg hero-btn-outline px-4 py-3 fw-semibold">
+                            <i class="fas fa-calendar-alt me-2"></i>Rencana Pelaksanaan
+                        </a>
+                    </div>
+                    <div class="hero-scroll-indicator mt-5" data-aos="fade" data-aos-delay="1000">
+                        <a href="#about" class="scroll-down">
+                            <span class="mouse">
+                                <span class="mouse-wheel"></span>
+                            </span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ABOUT SECTION ==================== -->
+    <section id="about" class="section-padding position-relative overflow-hidden">
+        <div class="section-bg-accent"></div>
+        <div class="container">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-6" data-aos="fade-right" data-aos-duration="1000">
+                    <div class="about-image-wrapper">
+                        <div class="about-image-main rounded-4 overflow-hidden shadow-lg">
+                            <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=800&q=80" alt="Kebersamaan Pemuda" class="img-fluid w-100">
+                        </div>
+                        <div class="about-image-accent rounded-3 shadow">
+                            <img src="https://images.unsplash.com/photo-1544027993-37dbfe43562a?w=400&q=80" alt="Komunitas" class="img-fluid w-100 rounded-3">
+                        </div>
+                        <div class="about-experience-badge">
+                            <span class="counter-number" data-target="2026">0</span>
+                            <small>Komunitas Aktif</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left" data-aos-duration="1000">
+                    <div class="section-label mb-3">
+                        <span class="badge bg-warning text-dark px-3 py-2"><i class="fas fa-info-circle me-1"></i> Tentang Kami</span>
+                    </div>
+                    <h2 class="section-title display-5 fw-bold mb-4">
+                        Siapa <span class="text-gradient">KAMPUS – KAMKEY PUSAT</span>?
+                    </h2>
+                    <div class="about-content">
+                        <p class="lead mb-4">
+                            <strong>KAMPUS – KAMKEY PUSAT</strong> adalah komunitas pemuda yang lahir dari semangat kebersamaan, 
+                            kepedulian, dan keinginan untuk membawa perubahan positif bagi masyarakat.
+                        </p>
+                        <div class="about-details">
+                            <div class="about-item d-flex mb-3">
+                                <div class="about-icon flex-shrink-0 me-3">
+                                    <i class="fas fa-bullseye text-warning fs-4"></i>
+                                </div>
+                                <div>
+                                    <h5 class="fw-bold">Tujuan Dibentuk</h5>
+                                    <p class="mb-0 text-muted">Menyatukan pemuda dalam wadah positif untuk mengembangkan potensi, kreativitas, dan kepedulian sosial melalui berbagai kegiatan yang bermanfaat bagi masyarakat.</p>
+                                </div>
+                            </div>
+                            <div class="about-item d-flex mb-3">
+                                <div class="about-icon flex-shrink-0 me-3">
+                                    <i class="fas fa-star text-warning fs-4"></i>
+                                </div>
+                                <div>
+                                    <h5 class="fw-bold">Harapan</h5>
+                                    <p class="mb-0 text-muted">Menjadi komunitas pemuda yang menjadi teladan, mampu menginspirasi, dan berkontribusi nyata dalam pembangunan masyarakat yang lebih baik.</p>
+                                </div>
+                            </div>
+                            <div class="about-item d-flex mb-3">
+                                <div class="about-icon flex-shrink-0 me-3">
+                                    <i class="fas fa-heart text-warning fs-4"></i>
+                                </div>
+                                <div>
+                                    <h5 class="fw-bold">Manfaat bagi Masyarakat</h5>
+                                    <p class="mb-0 text-muted">Menghadirkan kegiatan positif yang melibatkan seluruh lapisan masyarakat, mempererat tali persaudaraan, dan menciptakan lingkungan yang harmonis.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== VISI MISI SECTION ==================== -->
+    <section id="visi" class="section-padding visi-misi-section">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <div class="section-label mb-3">
+                    <span class="badge bg-warning text-dark px-3 py-2"><i class="fas fa-bullseye me-1"></i> Visi & Misi</span>
+                </div>
+                <h2 class="section-title display-5 fw-bold mb-3">Arah dan Tujuan <span class="text-gradient">Komunitas</span></h2>
+                <p class="lead text-muted">Landasan perjuangan Komunitas KAMPUS – KAMKEY PUSAT</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-5" data-aos="fade-right" data-aos-duration="1000">
+                    <div class="card-visi h-100 p-4 p-lg-5 rounded-4 position-relative overflow-hidden">
+                        <div class="visi-bg-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <div class="position-relative z-1">
+                            <div class="visi-icon mb-4">
+                                <i class="fas fa-eye fs-1 text-warning"></i>
+                            </div>
+                            <h3 class="fw-bold text-white mb-3">Visi</h3>
+                            <p class="visi-text text-white-50 lead">
+                                Membangun generasi muda yang <strong class="text-warning">bersatu</strong>, 
+                                <strong class="text-warning">kreatif</strong>, <strong class="text-warning">peduli</strong>, 
+                                <strong class="text-warning">bertanggung jawab</strong>, dan mampu membawa 
+                                <strong class="text-warning">perubahan positif</strong> bagi masyarakat.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7" data-aos="fade-left" data-aos-duration="1000">
+                    <div class="card-misi h-100 p-4 p-lg-5 rounded-4">
+                        <div class="misi-header mb-4">
+                            <div class="misi-icon mb-3">
+                                <i class="fas fa-list-check fs-1 text-warning"></i>
+                            </div>
+                            <h3 class="fw-bold mb-2">Misi Kami</h3>
+                            <p class="text-muted">7 Langkah konkret mewujudkan visi</p>
+                        </div>
+                        <div class="misi-list">
+                            <div class="misi-item d-flex align-items-start mb-3">
+                                <div class="misi-number flex-shrink-0 me-3">01</div>
+                                <div><strong>Mempererat persaudaraan</strong> antar pemuda dan masyarakat.</div>
+                            </div>
+                            <div class="misi-item d-flex align-items-start mb-3">
+                                <div class="misi-number flex-shrink-0 me-3">02</div>
+                                <div><strong>Mengembangkan bakat</strong> dan potensi pemuda.</div>
+                            </div>
+                            <div class="misi-item d-flex align-items-start mb-3">
+                                <div class="misi-number flex-shrink-0 me-3">03</div>
+                                <div><strong>Membantu masyarakat</strong> melalui kegiatan sosial.</div>
+                            </div>
+                            <div class="misi-item d-flex align-items-start mb-3">
+                                <div class="misi-number flex-shrink-0 me-3">04</div>
+                                <div><strong>Menyelenggarakan kegiatan positif</strong> yang edukatif dan inspiratif.</div>
+                            </div>
+                            <div class="misi-item d-flex align-items-start mb-3">
+                                <div class="misi-number flex-shrink-0 me-3">05</div>
+                                <div><strong>Menjaga persatuan</strong> dan kerukunan di tengah keberagaman.</div>
+                            </div>
+                            <div class="misi-item d-flex align-items-start mb-3">
+                                <div class="misi-number flex-shrink-0 me-3">06</div>
+                                <div><strong>Menumbuhkan jiwa kepemimpinan</strong> yang tangguh dan berintegritas.</div>
+                            </div>
+                            <div class="misi-item d-flex align-items-start mb-3">
+                                <div class="misi-number flex-shrink-0 me-3">07</div>
+                                <div><strong>Mengembangkan kreativitas</strong> dan inovasi pemuda.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== NILAI UTAMA SECTION ==================== -->
+    <section id="nilai" class="section-padding nilai-section">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <div class="section-label mb-3">
+                    <span class="badge bg-warning text-dark px-3 py-2"><i class="fas fa-gem me-1"></i> Nilai Utama</span>
+                </div>
+                <h2 class="section-title display-5 fw-bold mb-3">8 Pilar <span class="text-gradient">Komunitas</span></h2>
+                <p class="lead text-muted">Nilai-nilai yang menjadi fondasi dan pedoman komunitas</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-6 col-md-4 col-lg-3" data-aos="flip-left" data-aos-delay="100">
+                    <div class="nilai-card text-center p-4 rounded-4 h-100">
+                        <div class="nilai-icon-wrapper mx-auto mb-3">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h5 class="fw-bold mb-1">Persatuan</h5>
+                        <p class="small text-muted mb-0">Bersatu dalam keberagaman</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3" data-aos="flip-left" data-aos-delay="200">
+                    <div class="nilai-card text-center p-4 rounded-4 h-100">
+                        <div class="nilai-icon-wrapper mx-auto mb-3">
+                            <i class="fas fa-people-carry-box"></i>
+                        </div>
+                        <h5 class="fw-bold mb-1">Gotong Royong</h5>
+                        <p class="small text-muted mb-0">Bekerja sama untuk kebaikan</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3" data-aos="flip-left" data-aos-delay="300">
+                    <div class="nilai-card text-center p-4 rounded-4 h-100">
+                        <div class="nilai-icon-wrapper mx-auto mb-3">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h5 class="fw-bold mb-1">Kepedulian</h5>
+                        <p class="small text-muted mb-0">Peduli terhadap sesama</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3" data-aos="flip-left" data-aos-delay="400">
+                    <div class="nilai-card text-center p-4 rounded-4 h-100">
+                        <div class="nilai-icon-wrapper mx-auto mb-3">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                        <h5 class="fw-bold mb-1">Sportivitas</h5>
+                        <p class="small text-muted mb-0">Menjunjung fair play</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3" data-aos="flip-left" data-aos-delay="500">
+                    <div class="nilai-card text-center p-4 rounded-4 h-100">
+                        <div class="nilai-icon-wrapper mx-auto mb-3">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h5 class="fw-bold mb-1">Kreativitas</h5>
+                        <p class="small text-muted mb-0">Berinovasi tanpa batas</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3" data-aos="flip-left" data-aos-delay="600">
+                    <div class="nilai-card text-center p-4 rounded-4 h-100">
+                        <div class="nilai-icon-wrapper mx-auto mb-3">
+                            <i class="fas fa-crown"></i>
+                        </div>
+                        <h5 class="fw-bold mb-1">Kepemimpinan</h5>
+                        <p class="small text-muted mb-0">Menjadi pemimpin masa depan</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3" data-aos="flip-left" data-aos-delay="700">
+                    <div class="nilai-card text-center p-4 rounded-4 h-100">
+                        <div class="nilai-icon-wrapper mx-auto mb-3">
+                            <i class="fas fa-shield-halved"></i>
+                        </div>
+                        <h5 class="fw-bold mb-1">Tanggung Jawab</h5>
+                        <p class="small text-muted mb-0">Amanah dan dapat dipercaya</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3" data-aos="flip-left" data-aos-delay="800">
+                    <div class="nilai-card text-center p-4 rounded-4 h-100">
+                        <div class="nilai-icon-wrapper mx-auto mb-3">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h5 class="fw-bold mb-1">Kebersamaan</h5>
+                        <p class="small text-muted mb-0">Solidaritas tanpa batas</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== IDE KEGIATAN SECTION ==================== -->
+    <section id="kegiatan" class="section-padding kegiatan-section">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <div class="section-label mb-3">
+                    <span class="badge bg-warning text-dark px-3 py-2"><i class="fas fa-lightbulb me-1"></i> Ide Kegiatan</span>
+                </div>
+                <h2 class="section-title display-5 fw-bold mb-3">Program <span class="text-gradient">Kegiatan</span></h2>
+                <p class="lead text-muted">Berbagai ide kegiatan untuk semua kalangan</p>
+            </div>
+            <div class="row g-4">
+                <!-- Anak-anak -->
+                <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="kegiatan-card card border-0 rounded-4 h-100 overflow-hidden">
+                        <div class="kegiatan-card-header bg-gradient-orange p-4 text-center">
+                            <i class="fas fa-child fa-3x text-white"></i>
+                            <h5 class="text-white fw-bold mt-2 mb-0">Anak-anak</h5>
+                        </div>
+                        <div class="card-body p-4">
+                            <ul class="list-unstyled kegiatan-list mb-0">
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Lomba makan kerupuk</li>
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Balap karung</li>
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Estafet balon</li>
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Mewarnai</li>
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Menggambar</li>
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Tebak gambar</li>
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Joget balon</li>
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Memasukkan paku ke botol</li>
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Lomba cerdas cermat</li>
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Permainan edukatif</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <!-- Remaja -->
+                <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="kegiatan-card card border-0 rounded-4 h-100 overflow-hidden">
+                        <div class="kegiatan-card-header bg-gradient-blue p-4 text-center">
+                            <i class="fas fa-users fa-3x text-white"></i>
+                            <h5 class="text-white fw-bold mt-2 mb-0">Remaja</h5>
+                        </div>
+                        <div class="card-body p-4">
+                            <ul class="list-unstyled kegiatan-list mb-0">
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Turnamen futsal</li>
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Turnamen voli</li>
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Tarik tambang</li>
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Mobile Legends</li>
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>PUBG Mobile</li>
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Catur</li>
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Domino</li>
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Karaoke</li>
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Dance Competition</li>
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>E-Sport</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <!-- Dewasa -->
+                <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="kegiatan-card card border-0 rounded-4 h-100 overflow-hidden">
+                        <div class="kegiatan-card-header bg-gradient-gold p-4 text-center">
+                            <i class="fas fa-user-tie fa-3x text-white"></i>
+                            <h5 class="text-white fw-bold mt-2 mb-0">Dewasa</h5>
+                        </div>
+                        <div class="card-body p-4">
+                            <ul class="list-unstyled kegiatan-list mb-0">
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Jalan Santai</li>
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Senam Bersama</li>
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Kerja Bakti</li>
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Lomba Memasak</li>
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Family Games</li>
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Lomba Kebersihan</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <!-- Sosial -->
+                <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="kegiatan-card card border-0 rounded-4 h-100 overflow-hidden">
+                        <div class="kegiatan-card-header bg-gradient-red p-4 text-center">
+                            <i class="fas fa-hand-holding-heart fa-3x text-white"></i>
+                            <h5 class="text-white fw-bold mt-2 mb-0">Sosial</h5>
+                        </div>
+                        <div class="card-body p-4">
+                            <ul class="list-unstyled kegiatan-list mb-0">
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Donor Darah</li>
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Berbagi Sembako</li>
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Berbagi Alat Tulis</li>
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Pengobatan Gratis</li>
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Penanaman Pohon</li>
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Bersih-Bersih Lingkungan</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <!-- Pendidikan -->
+                <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="kegiatan-card card border-0 rounded-4 h-100 overflow-hidden">
+                        <div class="kegiatan-card-header bg-gradient-green p-4 text-center">
+                            <i class="fas fa-graduation-cap fa-3x text-white"></i>
+                            <h5 class="text-white fw-bold mt-2 mb-0">Pendidikan</h5>
+                        </div>
+                        <div class="card-body p-4">
+                            <ul class="list-unstyled kegiatan-list mb-0">
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Seminar Motivasi</li>
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Seminar Bahaya Narkoba</li>
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Seminar Digital</li>
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Pelatihan Komputer</li>
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Pelatihan Kepemimpinan</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <!-- Keagamaan -->
+                <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="600">
+                    <div class="kegiatan-card card border-0 rounded-4 h-100 overflow-hidden">
+                        <div class="kegiatan-card-header bg-gradient-purple p-4 text-center">
+                            <i class="fas fa-mosque fa-3x text-white"></i>
+                            <h5 class="text-white fw-bold mt-2 mb-0">Keagamaan</h5>
+                        </div>
+                        <div class="card-body p-4">
+                            <ul class="list-unstyled kegiatan-list mb-0">
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Doa Bersama</li>
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Ibadah Pemuda</li>
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Renungan</li>
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Bakti Sosial</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <!-- Seni Budaya -->
+                <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="700">
+                    <div class="kegiatan-card card border-0 rounded-4 h-100 overflow-hidden">
+                        <div class="kegiatan-card-header bg-gradient-pink p-4 text-center">
+                            <i class="fas fa-palette fa-3x text-white"></i>
+                            <h5 class="text-white fw-bold mt-2 mb-0">Seni Budaya</h5>
+                        </div>
+                        <div class="card-body p-4">
+                            <ul class="list-unstyled kegiatan-list mb-0">
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Tari Tradisional Papua</li>
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Fashion Show</li>
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Musik Akustik</li>
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Band Lokal</li>
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Drama</li>
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Paduan Suara</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <!-- Hiburan -->
+                <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="800">
+                    <div class="kegiatan-card card border-0 rounded-4 h-100 overflow-hidden">
+                        <div class="kegiatan-card-header bg-gradient-teal p-4 text-center">
+                            <i class="fas fa-music fa-3x text-white"></i>
+                            <h5 class="text-white fw-bold mt-2 mb-0">Hiburan</h5>
+                        </div>
+                        <div class="card-body p-4">
+                            <ul class="list-unstyled kegiatan-list mb-0">
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Doorprize</li>
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Lucky Draw</li>
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Games Bersama</li>
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Nonton Bareng</li>
+                                <li><i class="fas fa-check-circle text-warning me-2"></i>Malam Keakraban</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== TIMELINE SECTION ==================== -->
+    <section id="timeline" class="section-padding timeline-section">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <div class="section-label mb-3">
+                    <span class="badge bg-warning text-dark px-3 py-2"><i class="fas fa-road me-1"></i> Timeline</span>
+                </div>
+                <h2 class="section-title display-5 fw-bold mb-3">Timeline <span class="text-gradient">Persiapan</span></h2>
+                <p class="lead text-muted">10 tahapan menuju sukses</p>
+            </div>
+            <div class="timeline-wrapper position-relative">
+                <div class="timeline-line"></div>
+                <div class="row timeline-row">
+                    <div class="col-md-4 col-lg-2 timeline-col" data-aos="fade-up" data-aos-delay="100">
+                        <div class="timeline-item text-center">
+                            <div class="timeline-icon">1</div>
+                            <div class="timeline-content">
+                                <h6 class="fw-bold">Pengumpulan Ide</h6>
+                                <small class="text-muted">Mengumpulkan aspirasi</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 col-lg-2 timeline-col" data-aos="fade-up" data-aos-delay="200">
+                        <div class="timeline-item text-center">
+                            <div class="timeline-icon">2</div>
+                            <div class="timeline-content">
+                                <h6 class="fw-bold">Rapat Perdana</h6>
+                                <small class="text-muted">Musyawarah awal</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 col-lg-2 timeline-col" data-aos="fade-up" data-aos-delay="300">
+                        <div class="timeline-item text-center">
+                            <div class="timeline-icon">3</div>
+                            <div class="timeline-content">
+                                <h6 class="fw-bold">Pembentukan Panitia</h6>
+                                <small class="text-muted">Struktur kepanitiaan</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 col-lg-2 timeline-col" data-aos="fade-up" data-aos-delay="400">
+                        <div class="timeline-item text-center">
+                            <div class="timeline-icon">4</div>
+                            <div class="timeline-content">
+                                <h6 class="fw-bold">Penyusunan Proposal</h6>
+                                <small class="text-muted">Dokumen resmi</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 col-lg-2 timeline-col" data-aos="fade-up" data-aos-delay="500">
+                        <div class="timeline-item text-center">
+                            <div class="timeline-icon">5</div>
+                            <div class="timeline-content">
+                                <h6 class="fw-bold">Penggalangan Dana</h6>
+                                <small class="text-muted">Fundraising</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 col-lg-2 timeline-col" data-aos="fade-up" data-aos-delay="600">
+                        <div class="timeline-item text-center">
+                            <div class="timeline-icon">6</div>
+                            <div class="timeline-content">
+                                <h6 class="fw-bold">Pencarian Sponsor</h6>
+                                <small class="text-muted">Mitra kerjasama</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 col-lg-2 timeline-col" data-aos="fade-up" data-aos-delay="700">
+                        <div class="timeline-item text-center">
+                            <div class="timeline-icon">7</div>
+                            <div class="timeline-content">
+                                <h6 class="fw-bold">Persiapan Peralatan</h6>
+                                <small class="text-muted">Logistik & alat</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 col-lg-2 timeline-col" data-aos="fade-up" data-aos-delay="800">
+                        <div class="timeline-item text-center">
+                            <div class="timeline-icon">8</div>
+                            <div class="timeline-content">
+                                <h6 class="fw-bold">Gladi Bersih</h6>
+                                <small class="text-muted">Simulasi acara</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 col-lg-2 timeline-col" data-aos="fade-up" data-aos-delay="900">
+                        <div class="timeline-item text-center">
+                            <div class="timeline-icon success">9</div>
+                            <div class="timeline-content">
+                                <h6 class="fw-bold">Hari Pelaksanaan</h6>
+                                <small class="text-muted">Hari-H acara</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 col-lg-2 timeline-col" data-aos="fade-up" data-aos-delay="1000">
+                        <div class="timeline-item text-center">
+                            <div class="timeline-icon">10</div>
+                            <div class="timeline-content">
+                                <h6 class="fw-bold">Evaluasi</h6>
+                                <small class="text-muted">Review & laporan</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== STRUKTUR ORGANISASI ==================== -->
+    <section id="struktur" class="section-padding struktur-section">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <div class="section-label mb-3">
+                    <span class="badge bg-warning text-dark px-3 py-2"><i class="fas fa-sitemap me-1"></i> Struktur Organisasi</span>
+                </div>
+                <h2 class="section-title display-5 fw-bold mb-3">Kepengurusan <span class="text-gradient">Komunitas</span></h2>
+                <p class="lead text-muted">Tim solid yang siap bekerja untuk masyarakat</p>
+            </div>
+            <div class="row g-4">
+                <!-- Ketua -->
+                <div class="col-6 col-md-4 col-lg-3" data-aos="flip-up" data-aos-delay="100">
+                    <div class="struktur-card text-center p-4 rounded-4">
+                        <div class="struktur-avatar mx-auto mb-3">
+                            <i class="fas fa-crown"></i>
+                        </div>
+                        <h6 class="fw-bold mb-1">Ketua</h6>
+                        <small class="text-muted">Koordinator Utama</small>
+                    </div>
+                </div>
+                <!-- Wakil Ketua -->
+                <div class="col-6 col-md-4 col-lg-3" data-aos="flip-up" data-aos-delay="200">
+                    <div class="struktur-card text-center p-4 rounded-4">
+                        <div class="struktur-avatar mx-auto mb-3">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <h6 class="fw-bold mb-1">Wakil Ketua</h6>
+                        <small class="text-muted">Pendamping Ketua</small>
+                    </div>
+                </div>
+                <!-- Sekretaris -->
+                <div class="col-6 col-md-4 col-lg-3" data-aos="flip-up" data-aos-delay="300">
+                    <div class="struktur-card text-center p-4 rounded-4">
+                        <div class="struktur-avatar mx-auto mb-3">
+                            <i class="fas fa-file-alt"></i>
+                        </div>
+                        <h6 class="fw-bold mb-1">Sekretaris</h6>
+                        <small class="text-muted">Administrasi</small>
+                    </div>
+                </div>
+                <!-- Bendahara -->
+                <div class="col-6 col-md-4 col-lg-3" data-aos="flip-up" data-aos-delay="400">
+                    <div class="struktur-card text-center p-4 rounded-4">
+                        <div class="struktur-avatar mx-auto mb-3">
+                            <i class="fas fa-wallet"></i>
+                        </div>
+                        <h6 class="fw-bold mb-1">Bendahara</h6>
+                        <small class="text-muted">Keuangan</small>
+                    </div>
+                </div>
+                <!-- Divisi Acara -->
+                <div class="col-6 col-md-4 col-lg-3" data-aos="flip-up" data-aos-delay="500">
+                    <div class="struktur-card text-center p-4 rounded-4">
+                        <div class="struktur-avatar mx-auto mb-3">
+                            <i class="fas fa-calendar-check"></i>
+                        </div>
+                        <h6 class="fw-bold mb-1">Divisi Acara</h6>
+                        <small class="text-muted">Perencanaan acara</small>
+                    </div>
+                </div>
+                <!-- Divisi Perlengkapan -->
+                <div class="col-6 col-md-4 col-lg-3" data-aos="flip-up" data-aos-delay="600">
+                    <div class="struktur-card text-center p-4 rounded-4">
+                        <div class="struktur-avatar mx-auto mb-3">
+                            <i class="fas fa-toolbox"></i>
+                        </div>
+                        <h6 class="fw-bold mb-1">Divisi Perlengkapan</h6>
+                        <small class="text-muted">Sarana prasarana</small>
+                    </div>
+                </div>
+                <!-- Divisi Konsumsi -->
+                <div class="col-6 col-md-4 col-lg-3" data-aos="flip-up" data-aos-delay="700">
+                    <div class="struktur-card text-center p-4 rounded-4">
+                        <div class="struktur-avatar mx-auto mb-3">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <h6 class="fw-bold mb-1">Divisi Konsumsi</h6>
+                        <small class="text-muted">Makan & minum</small>
+                    </div>
+                </div>
+                <!-- Divisi Dokumentasi -->
+                <div class="col-6 col-md-4 col-lg-3" data-aos="flip-up" data-aos-delay="800">
+                    <div class="struktur-card text-center p-4 rounded-4">
+                        <div class="struktur-avatar mx-auto mb-3">
+                            <i class="fas fa-camera"></i>
+                        </div>
+                        <h6 class="fw-bold mb-1">Divisi Dokumentasi</h6>
+                        <small class="text-muted">Dokumentasi</small>
+                    </div>
+                </div>
+                <!-- Divisi Humas -->
+                <div class="col-6 col-md-4 col-lg-3" data-aos="flip-up" data-aos-delay="900">
+                    <div class="struktur-card text-center p-4 rounded-4">
+                        <div class="struktur-avatar mx-auto mb-3">
+                            <i class="fas fa-bullhorn"></i>
+                        </div>
+                        <h6 class="fw-bold mb-1">Divisi Humas</h6>
+                        <small class="text-muted">Hubungan masyarakat</small>
+                    </div>
+                </div>
+                <!-- Divisi Keamanan -->
+                <div class="col-6 col-md-4 col-lg-3" data-aos="flip-up" data-aos-delay="1000">
+                    <div class="struktur-card text-center p-4 rounded-4">
+                        <div class="struktur-avatar mx-auto mb-3">
+                            <i class="fas fa-shield-halved"></i>
+                        </div>
+                        <h6 class="fw-bold mb-1">Divisi Keamanan</h6>
+                        <small class="text-muted">Keamanan</small>
+                    </div>
+                </div>
+                <!-- Divisi Sponsorship -->
+                <div class="col-6 col-md-4 col-lg-3" data-aos="flip-up" data-aos-delay="1100">
+                    <div class="struktur-card text-center p-4 rounded-4">
+                        <div class="struktur-avatar mx-auto mb-3">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h6 class="fw-bold mb-1">Divisi Sponsorship</h6>
+                        <small class="text-muted">Kerjasama sponsor</small>
+                    </div>
+                </div>
+                <!-- Divisi Kebersihan -->
+                <div class="col-6 col-md-4 col-lg-3" data-aos="flip-up" data-aos-delay="1200">
+                    <div class="struktur-card text-center p-4 rounded-4">
+                        <div class="struktur-avatar mx-auto mb-3">
+                            <i class="fas fa-broom"></i>
+                        </div>
+                        <h6 class="fw-bold mb-1">Divisi Kebersihan</h6>
+                        <small class="text-muted">Kebersihan lingkungan</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== RENCANA ANGGARAN ==================== -->
+    <section id="anggaran" class="section-padding anggaran-section">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <div class="section-label mb-3">
+                    <span class="badge bg-warning text-dark px-3 py-2"><i class="fas fa-coins me-1"></i> Rencana Anggaran</span>
+                </div>
+                <h2 class="section-title display-5 fw-bold mb-3">Target <span class="text-gradient">Dana</span></h2>
+                <p class="lead text-muted">Simulasi sumber pendanaan kegiatan</p>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="anggaran-card p-4 p-lg-5 rounded-4" data-aos="fade-up">
+                        <div class="text-center mb-4">
+                            <div class="target-dana display-3 fw-bold text-warning">
+                                <span class="counter-number" data-target="50000000">0</span>
+                            </div>
+                            <p class="text-muted mb-0">Target Dana (Rp)</p>
+                        </div>
+                        <div class="anggaran-item mb-4">
+                            <div class="d-flex justify-content-between mb-2">
+                                <span><i class="fas fa-building text-warning me-2"></i>Sponsor</span>
+                                <span class="fw-bold">35%</span>
+                            </div>
+                            <div class="progress anggaran-progress" style="height: 12px;">
+                                <div class="progress-bar bg-warning progress-bar-animated" role="progressbar" style="width: 35%" aria-valuenow="35" aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                        </div>
+                        <div class="anggaran-item mb-4">
+                            <div class="d-flex justify-content-between mb-2">
+                                <span><i class="fas fa-hand-holding-heart text-warning me-2"></i>Donatur</span>
+                                <span class="fw-bold">25%</span>
+                            </div>
+                            <div class="progress anggaran-progress" style="height: 12px;">
+                                <div class="progress-bar bg-success progress-bar-animated" role="progressbar" style="width: 25%" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                        </div>
+                        <div class="anggaran-item mb-4">
+                            <div class="d-flex justify-content-between mb-2">
+                                <span><i class="fas fa-users text-warning me-2"></i>Iuran Anggota</span>
+                                <span class="fw-bold">25%</span>
+                            </div>
+                            <div class="progress anggaran-progress" style="height: 12px;">
+                                <div class="progress-bar bg-info progress-bar-animated" role="progressbar" style="width: 25%" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                        </div>
+                        <div class="anggaran-item mb-0">
+                            <div class="d-flex justify-content-between mb-2">
+                                <span><i class="fas fa-piggy-bank text-warning me-2"></i>Kas Pemuda</span>
+                                <span class="fw-bold">15%</span>
+                            </div>
+                            <div class="progress anggaran-progress" style="height: 12px;">
+                                <div class="progress-bar bg-primary progress-bar-animated" role="progressbar" style="width: 15%" aria-valuenow="15" aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SPONSOR SECTION ==================== -->
+    <section id="sponsor" class="section-padding sponsor-section">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <div class="section-label mb-3">
+                    <span class="badge bg-warning text-dark px-3 py-2"><i class="fas fa-handshake me-1"></i> Sponsor</span>
+                </div>
+                <h2 class="section-title display-5 fw-bold mb-3">Mitra & <span class="text-gradient">Sponsor</span></h2>
+                <p class="lead text-muted">Dukungan dari berbagai pihak</p>
+            </div>
+            <div class="row g-4 justify-content-center">
+                <div class="col-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="sponsor-card text-center p-4 rounded-3">
+                        <div class="sponsor-logo mx-auto mb-2">
+                            <i class="fas fa-building fa-3x text-muted"></i>
+                        </div>
+                        <small class="text-muted fw-semibold">Logo Sponsor</small>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="sponsor-card text-center p-4 rounded-3">
+                        <div class="sponsor-logo mx-auto mb-2">
+                            <i class="fas fa-store fa-3x text-muted"></i>
+                        </div>
+                        <small class="text-muted fw-semibold">Logo Sponsor</small>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="sponsor-card text-center p-4 rounded-3">
+                        <div class="sponsor-logo mx-auto mb-2">
+                            <i class="fas fa-truck fa-3x text-muted"></i>
+                        </div>
+                        <small class="text-muted fw-semibold">Logo Sponsor</small>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="sponsor-card text-center p-4 rounded-3">
+                        <div class="sponsor-logo mx-auto mb-2">
+                            <i class="fas fa-hospital fa-3x text-muted"></i>
+                        </div>
+                        <small class="text-muted fw-semibold">Logo Sponsor</small>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="sponsor-card text-center p-4 rounded-3">
+                        <div class="sponsor-logo mx-auto mb-2">
+                            <i class="fas fa-university fa-3x text-muted"></i>
+                        </div>
+                        <small class="text-muted fw-semibold">Logo Sponsor</small>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-delay="600">
+                    <div class="sponsor-card text-center p-4 rounded-3">
+                        <div class="sponsor-logo mx-auto mb-2">
+                            <i class="fas fa-church fa-3x text-muted"></i>
+                        </div>
+                        <small class="text-muted fw-semibold">Logo Sponsor</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== GALERI INSPIRASI ==================== -->
+    <section id="gallery" class="section-padding gallery-section">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <div class="section-label mb-3">
+                    <span class="badge bg-warning text-dark px-3 py-2"><i class="fas fa-images me-1"></i> Galeri Inspirasi</span>
+                </div>
+                <h2 class="section-title display-5 fw-bold mb-3">Dokumentasi <span class="text-gradient">Inspirasi</span></h2>
+                <p class="lead text-muted">Gambaran nyata kegiatan yang akan dilaksanakan</p>
+            </div>
+            <div class="row g-3">
+                <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="gallery-card rounded-3 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1599059813005-11265ba4b4ce?w=400&q=80" alt="Lomba balap karung" class="img-fluid w-100" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span>Balap Karung</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="gallery-card rounded-3 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1560253023-3ec5d502959f?w=400&q=80" alt="Lomba makan kerupuk" class="img-fluid w-100" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span>Lomba Makan Kerupuk</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="gallery-card rounded-3 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1579684453423-f84349ef60b0?w=400&q=80" alt="Lomba mewarnai" class="img-fluid w-100" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span>Lomba Mewarnai</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="gallery-card rounded-3 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=400&q=80" alt="Turnamen futsal" class="img-fluid w-100" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span>Turnamen Futsal</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="gallery-card rounded-3 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1612872087720-bb876e2e67d1?w=400&q=80" alt="Turnamen voli" class="img-fluid w-100" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span>Turnamen Voli</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="600">
+                    <div class="gallery-card rounded-3 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1562077772-3bd45faf3053?w=400&q=80" alt="Tarik tambang" class="img-fluid w-100" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span>Tarik Tambang</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="700">
+                    <div class="gallery-card rounded-3 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&q=80" alt="Jalan santai" class="img-fluid w-100" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span>Jalan Santai</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="800">
+                    <div class="gallery-card rounded-3 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1581578017093-cd30f0c6b9b0?w=400&q=80" alt="Kerja bakti" class="img-fluid w-100" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span>Kerja Bakti</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="900">
+                    <div class="gallery-card rounded-3 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=400&q=80" alt="Penanaman pohon" class="img-fluid w-100" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span>Penanaman Pohon</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="1000">
+                    <div class="gallery-card rounded-3 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1615461066841-6116e61058f4?w=400&q=80" alt="Donor darah" class="img-fluid w-100" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span>Donor Darah</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="1100">
+                    <div class="gallery-card rounded-3 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?w=400&q=80" alt="Pembagian sembako" class="img-fluid w-100" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span>Pembagian Sembako</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="1200">
+                    <div class="gallery-card rounded-3 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1559223607-a43c990c692c?w=400&q=80" alt="Seminar" class="img-fluid w-100" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span>Seminar Pemuda</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="1300">
+                    <div class="gallery-card rounded-3 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=400&q=80" alt="Hiburan malam" class="img-fluid w-100" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span>Panggung Hiburan</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="1400">
+                    <div class="gallery-card rounded-3 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1540228232483-1b64a7024923?w=400&q=80" alt="Tari tradisional" class="img-fluid w-100" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span>Tari Tradisional</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="1500">
+                    <div class="gallery-card rounded-3 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=400&q=80" alt="Band akustik" class="img-fluid w-100" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span>Band Akustik</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="1600">
+                    <div class="gallery-card rounded-3 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1558036117-15d82a90b9b1?w=400&q=80" alt="Doorprize" class="img-fluid w-100" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span>Doorprize</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="1700">
+                    <div class="gallery-card rounded-3 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1559291001-2df2af33e9a1?w=400&q=80" alt="Bazar UMKM" class="img-fluid w-100" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span>Bazar UMKM</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="1800">
+                    <div class="gallery-card rounded-3 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=400&q=80" alt="Kebersamaan warga" class="img-fluid w-100" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span>Kebersamaan Warga</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="1900">
+                    <div class="gallery-card rounded-3 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=400&q=80" alt="Rapat panitia" class="img-fluid w-100" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span>Rapat Panitia</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3" data-aos="zoom-in" data-aos-delay="2000">
+                    <div class="gallery-card rounded-3 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?w=400&q=80" alt="Acara masyarakat" class="img-fluid w-100" loading="lazy">
+                        <div class="gallery-overlay">
+                            <span>Acara Masyarakat</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FORM IDE ==================== -->
+    <section id="form-ide" class="section-padding form-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="text-center mb-5" data-aos="fade-up">
+                        <div class="section-label mb-3">
+                            <span class="badge bg-warning text-dark px-3 py-2"><i class="fas fa-pen me-1"></i> Form Ide</span>
+                        </div>
+                        <h2 class="section-title display-5 fw-bold mb-3">Bagikan <span class="text-gradient">Ide Kamu</span></h2>
+                        <p class="lead text-muted">Setiap ide berharga untuk kemajuan komunitas</p>
+                    </div>
+                    <div class="form-card p-4 p-lg-5 rounded-4" data-aos="fade-up" data-aos-delay="200">
+                        <form id="ideForm">
+                            <div class="mb-4">
+                                <label for="nama" class="form-label fw-semibold">Nama Lengkap</label>
+                                <div class="input-group">
+                                    <span class="input-group-text bg-transparent"><i class="fas fa-user text-warning"></i></span>
+                                    <input type="text" class="form-control" id="nama" placeholder="Masukkan nama Anda" required>
+                                </div>
+                            </div>
+                            <div class="mb-4">
+                                <label for="ide" class="form-label fw-semibold">Ide Kegiatan</label>
+                                <div class="input-group">
+                                    <span class="input-group-text bg-transparent"><i class="fas fa-lightbulb text-warning"></i></span>
+                                    <input type="text" class="form-control" id="ide" placeholder="Jenis kegiatan yang diusulkan" required>
+                                </div>
+                            </div>
+                            <div class="mb-4">
+                                <label for="komentar" class="form-label fw-semibold">Komentar / Saran</label>
+                                <div class="input-group">
+                                    <span class="input-group-text bg-transparent"><i class="fas fa-comment text-warning"></i></span>
+                                    <textarea class="form-control" id="komentar" rows="4" placeholder="Tulis komentar atau saran Anda..." required></textarea>
+                                </div>
+                            </div>
+                            <div class="text-center">
+                                <button type="submit" class="btn btn-warning btn-lg px-5 py-3 fw-semibold submit-btn">
+                                    <i class="fas fa-paper-plane me-2"></i>Kirim Ide
+                                </button>
+                            </div>
+                        </form>
+                        <div id="formMessage" class="alert d-none mt-4 text-center"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer-section py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <div class="footer-brand d-flex align-items-center mb-3">
+                        <i class="fas fa-hands-helping text-warning me-2 fs-2"></i>
+                        <div>
+                            <h5 class="fw-bold text-white mb-0">KAMPUS</h5>
+                            <small class="text-warning">KAMKEY PUSAT</small>
+                        </div>
+                    </div>
+                    <p class="text-white-50 small">
+                        Komunitas Pemuda untuk Persatuan, Kreativitas, dan Pengabdian kepada Masyarakat.
+                    </p>
+                    <div class="footer-tagline fst-italic text-warning mb-3">
+                        "Bersatu dalam Kebersamaan, Berkarya untuk Masyarakat."
+                    </div>
+                    <div class="footer-social d-flex gap-2">
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3 col-lg-2">
+                    <h6 class="fw-bold text-white mb-3">Navigasi</h6>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#home">Beranda</a></li>
+                        <li><a href="#about">Tentang</a></li>
+                        <li><a href="#visi">Visi & Misi</a></li>
+                        <li><a href="#kegiatan">Kegiatan</a></li>
+                        <li><a href="#gallery">Galeri</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-3 col-lg-2">
+                    <h6 class="fw-bold text-white mb-3">Kategori</h6>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#kegiatan">Anak-anak</a></li>
+                        <li><a href="#kegiatan">Remaja</a></li>
+                        <li><a href="#kegiatan">Dewasa</a></li>
+                        <li><a href="#kegiatan">Sosial</a></li>
+                        <li><a href="#kegiatan">Pendidikan</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h6 class="fw-bold text-white mb-3">Hubungi Kami</h6>
+                    <ul class="list-unstyled footer-contact">
+                        <li class="d-flex mb-2">
+                            <i class="fas fa-map-marker-alt text-warning me-2 mt-1"></i>
+                            <small class="text-white-50">KAMKEY, Papua, Indonesia</small>
+                        </li>
+                        <li class="d-flex mb-2">
+                            <i class="fas fa-envelope text-warning me-2 mt-1"></i>
+                            <small class="text-white-50">kampus.kamkey@gmail.com</small>
+                        </li>
+                        <li class="d-flex mb-2">
+                            <i class="fas fa-phone text-warning me-2 mt-1"></i>
+                            <small class="text-white-50">+62 8xx-xxxx-xxxx</small>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="border-secondary my-4">
+            <div class="text-center">
+                <p class="text-white-50 small mb-0">
+                    &copy; Copyright 2026 <span class="text-warning">KAMPUS – KAMKEY PUSAT</span>. All Rights Reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== BACK TO TOP ==================== -->
+    <button id="backToTop" class="btn btn-warning rounded-circle shadow" title="Kembali ke atas">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- ==================== SCRIPTS ==================== -->
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS Animation JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
+
